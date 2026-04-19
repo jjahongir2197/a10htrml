@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Mini Chat</h2>
+
+<a href="/login">Login as Jahongir</a>
+
+<form method="POST">
+    <input name="msg" placeholder="Write message">
+    <button>Send</button>
+</form>
+
+<hr>
+
+{% for m in messages %}
+    <p>{{ m }}</p>
+{% endfor %}
+
+</body>
+</html>
